@@ -1,0 +1,11 @@
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+logs/
+
+*.db
+
+data/sales.csv
+data/purchases.csv
+data/inventory.db
+inventory.db
